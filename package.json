@@ -1,0 +1,22 @@
+{
+  "name": "agent-pay-bridge",
+  "version": "0.1.0",
+  "description": "One interface for AI agent payments across x402, AP2, and ACP — auto-detects which protocol a merchant supports and pays through it.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example": "tsx examples/basic-usage.ts"
+  },
+  "keywords": ["x402", "ap2", "acp", "agentic-commerce", "ai-agents", "payments"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.0.0",
+    "tsx": "^4.19.0"
+  }
+}
