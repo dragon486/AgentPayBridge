@@ -1,4 +1,6 @@
-<img src="assets/logo.png" alt="AgentPayBridge Logo" width="320" />
+<img src="https://raw.githubusercontent.com/dragon486/AgentPayBridge/main/assets/logo.png" alt="AgentPayBridge Logo" width="320" />
+
+# agent-pay-bridge
 **One call. Any agent payment protocol.**
 
 [![npm](https://img.shields.io/npm/v/agent-pay-bridge?color=brightgreen)](https://www.npmjs.com/package/agent-pay-bridge)

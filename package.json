@@ -1,6 +1,6 @@
 {
   "name": "agent-pay-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One interface for AI agent payments across x402, AP2, and ACP — auto-detects which protocol a merchant supports and pays through it.",
   "type": "module",
   "main": "dist/index.js",
@@ -13,6 +13,7 @@
   },
   "files": [
     "dist",
+    "assets",
     "README.md",
     "LICENSE"
   ],
