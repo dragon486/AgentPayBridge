@@ -5,14 +5,50 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build && npm test",
     "test": "vitest run",
     "test:watch": "vitest",
     "example": "tsx examples/basic-usage.ts"
   },
-  "keywords": ["x402", "ap2", "acp", "agentic-commerce", "ai-agents", "payments"],
+  "keywords": [
+    "x402",
+    "ap2",
+    "acp",
+    "agentic-commerce",
+    "agentic-payments",
+    "ai-agents",
+    "payments",
+    "coinbase",
+    "usdc",
+    "llm-tools",
+    "mcp",
+    "agent-payments",
+    "web3",
+    "typescript"
+  ],
+  "author": "dragon486 <https://github.com/dragon486>",
   "license": "MIT",
+  "homepage": "https://github.com/dragon486/AgentPayBridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dragon486/AgentPayBridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dragon486/AgentPayBridge/issues"
+  },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "typescript": "^5.9.0",
