@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="AgentPayBridge Logo" width="320" />
+
 # agent-pay-bridge
 
 **One call. Any agent payment protocol.**
@@ -201,7 +203,7 @@ Write one adapter, register it with `new PayBridge([..., yourAdapter])` — done
 | `amountPaid` | `string` | Actual amount charged (base units) |
 | `currency` | `string` | Currency / token |
 | `settlementRef` | `string` | Tx hash, mandate ID, or SPT token |
-| `raw` | `unknown` | Full protocol response for auditing |
+| `raw` | `unknown` | Full protocol response payload |
 
 ---
 
